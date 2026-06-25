@@ -29,6 +29,13 @@ The system reads RFID card/tag UID and displays the detected UID through serial 
 * 3.3V → 3.3V
 * GND → GND
 
+## Project Pics
+
+<img width="1280" height="960" alt="WhatsApp Image 2026-06-25 at 6 20 17 PM" src="https://github.com/user-attachments/assets/131c0ab2-9a6d-4996-81f5-b529273644da" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-06-25 at 6 19 48 PM" src="https://github.com/user-attachments/assets/dee5b0f5-b05f-480e-b836-d71707adf5ef" />
+
+
+
 ## Skills Learned
 
 * SPI communication
